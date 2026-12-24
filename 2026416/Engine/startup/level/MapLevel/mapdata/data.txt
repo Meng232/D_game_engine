@@ -1,0 +1,18 @@
+# 地图边界数据（与 mapData.cpp 内 gMapBoundary / mapBoundaryGrid() 应对齐；读取逻辑待实现）
+# 格式：第一行 width height（y 方向格数、x 方向格数）；以下 x 行、每行 y 个字符，0/1。
+# 世界原点：碰撞 MapLevel::mBoundaryWorldOriginGridX/Y；地表 mFloorWorldOriginGridX/Y（可不同）。
+# 格尺寸：碰撞 mBoundaryCell*；地表 mFloorCellLength/Width。
+7 13
+1111111
+1000001
+1000001
+1000001
+1000001
+1000001
+1000001
+1000001
+1000001
+1000001
+1000001
+1000001
+1111111

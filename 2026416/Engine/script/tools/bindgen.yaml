@@ -1,0 +1,5 @@
+# 绑定生成配置
+# 运行: python script/tools/bindgen.py [文件夹路径]
+# 不传路径则使用下方 scan_dirs，递归遍历目录下所有 .h/.hpp，只处理 struct 定义的组件
+scan_dirs:
+  - startup/src/component

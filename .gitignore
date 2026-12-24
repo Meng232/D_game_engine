@@ -1,0 +1,27 @@
+# ===== 旧版本副本，不纳入版本管理 =====
+/2026415 - 副本/
+
+# ===== Visual Studio / 编译产物 =====
+**/.vs/
+**/build/
+**/out/
+**/x64/
+**/Debug/
+**/Release/
+*.obj
+*.pdb
+*.exe
+*.dll
+*.lib
+*.ilk
+*.pch
+*.ipch
+*.tlog
+*.log
+
+# ===== 大体积第三方二进制库（assimp 等 .lib 共约 340MB） =====
+/2026416/Engine/thirdParty/libs/
+
+# ===== 模型 / 贴图资源（约 660MB），仅保留 shader 源码 =====
+/2026416/Engine/assets/*
+!/2026416/Engine/assets/shaders/
